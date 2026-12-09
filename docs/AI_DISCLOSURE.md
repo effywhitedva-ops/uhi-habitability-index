@@ -16,3 +16,18 @@
 6. The automated tests (`tests/test_v61.py`, `tests/test_v6.py`) pass in full on the released code.
 
 Literature values were checked against the original sources (DOI records and NASA ADS). The author is responsible for the scientific content. The agents are tools, not authors.
+
+# Use of AI agents in UHI v6.2
+
+**Agents.** The same two custom agents took part in the v6.2 analyses and documentation, now named with the tools through which they were accessed: **Shoggothsito** (a custom software agent used on Grok Bot; the specific underlying model version is not exposed to users) for implementation and execution, and **Aetherios** (Gemini Neón, a custom agent built on Google Gemini as provided by the Google Antigravity environment) for technical review.
+
+**What they did in v6.2.**
+- Shoggothsito implemented the author's pre-registered value-of-information and PandExo comparison designs in Python, ran the sealed analyses, wrote the test of the VoI rules, generated the tables and figures from scripts, kept the run logs, and drafted and language-edited the reports and this deposit's documentation under the author's direction.
+- Aetherios provided technical review.
+- No agent chose the decision rule, the target lists, the measurement precisions, the ETC mode, or the agreement threshold: those were written into the pre-registrations and hashed before the runs. The author reviewed every step and is responsible for the content.
+
+**How their output was checked.**
+- The pre-registration files were hashed before the analyses were run; the SHA-256 digests in `analyses_ija/` still match those hashes.
+- The VoI capture step checks identity of the baseline realisation against the published `results/v6.1` rocky 5σ table.
+- The ETC comparison applies only the pre-registered Spearman rule to label rank agreement; the SNR ≥ 5 count is reported as a diagnostic and was not used as the decision rule.
+- Literature values used in the IJA manuscript were checked against the original sources (DOI records).

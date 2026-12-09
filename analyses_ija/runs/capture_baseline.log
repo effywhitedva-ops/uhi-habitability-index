@@ -1,0 +1,16 @@
+clone_commit 8095b5beb8ffc731ca7b3fd287eeaa40a5c23610
+capture 0/6112 0s
+capture 500/6112 13s
+capture 1000/6112 26s
+capture 1500/6112 39s
+capture 2000/6112 51s
+capture 2500/6112 63s
+capture 3000/6112 76s
+capture 3500/6112 89s
+capture 4000/6112 102s
+capture 4500/6112 114s
+capture 5000/6112 127s
+capture 5500/6112 140s
+capture 6000/6112 152s
+capture finished in 162.0s
+{"commit": "8095b5beb8ffc731ca7b3fd287eeaa40a5c23610", "seconds": 162.0, "identity_vs_official_csv": {"UHI_rank": 9.71445146547012e-17, "P_alive": 0.0, "P_top10": 0.0, "rank_med": 0.0}, "nominal_top10": {"JWST": ["TRAPPIST-1 e", "Kepler-442 b", "TRAPPIST-1 f", "TRAPPIST-1 d", "TOI-1452 b", "Gliese 12 b", "Kepler-452 b", "Kepler-1544 b", "Kepler-1649 c", "TRAPPIST-1 g"], "ELT": ["GJ 273 b", "Wolf 1061 c", "GJ 1061 d", "Proxima Cen b", "GJ 3378 b", "Ross 128 b", "GJ 251 b", "GJ 682 b", "GJ 433 d", "Gl 725 B c"]}, "n_planets": 6112, "n_draws": 10000, "seed": 42, "thr": 5.0, "clone": "<UHI_PACKAGE_ROOT>"}

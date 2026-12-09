@@ -1,5 +1,23 @@
 # Changelog
 
+## v6.2 (2026-12-01, analyses for the IJA manuscript)
+Zenodo version DOI of v6.2: 10.5281/zenodo.24730291 (concept DOI 10.5281/zenodo.24358421).
+
+**No numerical change to the v6.1 lists.** The model code, the catalogue snapshot and every file under `results/v6.1/` are those of v6.1.1 (version DOI 10.5281/zenodo.24431744), which is itself numerically identical to v6.1 (10.5281/zenodo.24430693). This version adds the two pre-registered analyses prepared for the International Journal of Astrobiology submission, in the new folder `analyses_ija/`.
+
+**Decision record.** On 2026-12-01 the author approved assembling this package so that the public archive matches the manuscript statement that the code is public, including the value-of-information and PandExo scripts. Publication on Zenodo proceeds only after the author reviews the contents.
+
+### Added
+- `analyses_ija/`: sealed pre-registrations `PRERREGISTRO_VOI.md` and `PRERREGISTRO_ETC.md` (SHA-256 `ca92dd6f21b273748808c6b6d0339f164fc2957759b4a114efa29e4ff99096bf` and `c660ff805050b47a227d395729ef4d6c23fb16b8a3e7ee244e18090162110367`, computed before the runs), the result reports, commented scripts, tests, CSV tables, figures, and the run products (summary JSON, captured baseline draws, PandExo native arrays).
+- `analyses_ija/README.md` (English): how to reproduce each analysis, the software versions (PandExo 2026.7.2, Pandeia 2026.7), and an explicit note that agreement on the diagnostic SNR ≥ 5 threshold (5 of 10 targets) is not the pre-registered criterion. The pre-registered ETC rule is Spearman rank agreement (ρ = 0.879 ≥ 0.70).
+- `analyses_ija/etc_data/README.md`: official STScI / PandExo locations for the 2026.7 reference data, which are not shipped (PSFs alone are ~4 GiB).
+
+### Notes
+- The analyses were not used to rescore the published v6.1 lists.
+- The sealed pre-registrations are byte-identical to the hashed originals and therefore still mention the working-directory paths of the machine on which they were written. Scripts and result reports in this package use relative paths only.
+- AI use for these analyses: Shoggothsito (Grok Bot) implemented and ran them under the author's direction; Aetherios (Gemini Neón) provided technical review. See `docs/AI_DISCLOSURE.md`.
+
+
 ## v6.1.1 (2026-11-21, documentation release)
 **No numerical change.** The model code is the v6.1 code: once docstrings are removed, every Python module has the same syntax tree as tag `v6.1` (`tools/ast_identity_check.py`). Rerunning the main configuration at 5σ and 3σ (seed 42) reproduces all `results/v6.1` branch and anchor CSVs byte for byte; only the runtime field of the summary JSONs changes.
 

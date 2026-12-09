@@ -1,9 +1,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24358421.svg)](https://doi.org/10.5281/zenodo.24358421)
 
-# UHI v6.1: facility-specific, probabilistic priority lists of temperate exoplanets
+# UHI v6.2: facility-specific, probabilistic priority lists of temperate exoplanets
 
 **Author:** Dr. Effy Viridis, Independent Researcher, ORCID [0009-0004-5620-5352](https://orcid.org/0009-0004-5620-5352)
-**Release:** `v6.1.1` (2026-11-21), version DOI [10.5281/zenodo.24431744](https://doi.org/10.5281/zenodo.24431744), a documentation release of v6.1: English code comments, README corrections and the top-N membership analysis. Model code and numerical outputs are identical to `v6.1` (version DOI [10.5281/zenodo.24430693](https://doi.org/10.5281/zenodo.24430693)). · **Code:** MIT · **Data, results, figures:** CC BY 4.0
+**Release:** `v6.2` (2026-12-01), version DOI [10.5281/zenodo.24730291](https://doi.org/10.5281/zenodo.24730291). Adds the pre-registered value-of-information analysis and the PandExo / Pandeia 2026.7 comparison prepared for the International Journal of Astrobiology manuscript. **Model code and the v6.1 numerical lists are unchanged** from `v6.1.1` (version DOI [10.5281/zenodo.24431744](https://doi.org/10.5281/zenodo.24431744)), which is itself numerically identical to `v6.1` (version DOI [10.5281/zenodo.24430693](https://doi.org/10.5281/zenodo.24430693)). · **Code:** MIT · **Data, results, figures:** CC BY 4.0
 
 ## In one paragraph
 This package ranks planets from the NASA Exoplanet Archive by how worthwhile they are as targets for atmospheric characterization. Every planet gets 10,000 Monte Carlo realizations that carry the catalogue uncertainties through four layers: climate (with a smooth tidal-locking transition), atmospheric retention under the star's cumulative XUV output, a per-draw composition class (rocky, Hycean or gas-rich), and a detection model for the one facility that suits it (JWST for transiting planets, ELT/PCS reflected light for the rest). For each planet the code reports the probability of passing every veto (`P_alive`), the score conditional on passing, the probability of landing in the top 10 (`P_top10`), and the composite `UHI_rank`. Lists are produced **per facility and per composition class**. They are not meant to be merged into one cross-facility ranking.
@@ -11,6 +11,15 @@ This package ranks planets from the NASA Exoplanet Archive by how worthwhile the
 **Status of the branches.** The rocky branch is the main product. Its global sensitivity analysis meets the closing criterion on the half-width reading (10/10 leading parameters at both thresholds) but not on the stricter full-width reading (9/10 at both thresholds). The Hycean branch is released as **INDICATIVE (not converged)**; see "Global sensitivity" below.
 
 The previous model, v5.2, stays frozen and citable on Zenodo (version DOI [10.5281/zenodo.24358996](https://doi.org/10.5281/zenodo.24358996), Git tags `v5.2-final`, `v5.2.1`, `v5.2.2`). v6.1 is a different model, so its numbers should not be compared one to one with v5.2 tables.
+
+
+## What is new in v6.2
+A new folder, [`analyses_ija/`](analyses_ija/README.md), archives two analyses that were pre-registered and then run on the published 5σ rocky top tens. They do not replace or rescore the v6.1 lists.
+
+- **Value of information.** Under the pre-registered rule, a new radius is decision-relevant for all ten rocky ELT/PCS targets; a 20 per cent mass or a 30 per cent age alone is not decision-relevant for the JWST list.
+- **PandExo (2026.7.2) / Pandeia (2026.7), NIRISS SOSS.** Ranks agree (Spearman ρ = 0.879 ≥ 0.70), which is the pre-registered criterion. The diagnostic SNR ≥ 5 decision matches in only five of the ten targets; that count is not the pre-registered rule.
+
+The preprint of the v6.1 framework is [arXiv:2611.31181](https://arxiv.org/abs/2611.31181).
 
 ## Concrete use cases
 1. **Choosing JWST transmission targets among temperate rocky planets.** Open `results/v6.1/uhi_v6_rocky_main_5s.csv`, keep `transiting == 1`, and sort by `UHI_rank`. At 5σ the first five are TRAPPIST-1 e, Kepler-442 b, TRAPPIST-1 f, TRAPPIST-1 d and TOI-1452 b. Each row also gives `P_alive`, `P_top10`, `P_R` (probability of being rocky) and the median sub-scores, so a proposer can see *why* a planet ranks where it does.
@@ -143,6 +152,7 @@ Membership is limited mainly by survival: in the draws where a planet survives, 
 | `logs/v6.1/` | Run logs written by the batch scripts and the frozen environment listing; `logs/release_v6.1/` has the pre-release test logs |
 | `docs/assumptions_v6_es.md` | Every assumption with its source or flagged as an assumption (Spanish) |
 | `docs/AI_DISCLOSURE.md` | How AI agents were used and how their output was checked |
+| `analyses_ija/` | Pre-registered VoI and PandExo analyses for the IJA manuscript (v6.2); see that folder's README |
 | `patches/` | Small Python 3.13 fix applied to the Mors code when building the grid |
 
 **Not included:** the raw Sobol arrays `Y_raw.npy` (about 250 MB per threshold, above the GitHub file limit; only needed to resume an interrupted run), and the third-party Mors code and stellar-track grid (`ext/`), which are only needed to rebuild `data/mors_grid.npz`. Get Mors from Johnstone et al. (2021) and its stellar models from the Zenodo record cited in `src/build_mors_grid.py`.
@@ -157,4 +167,4 @@ Membership is limited mainly by survival: in the draws where a planet survives, 
 - NASA Exoplanet Archive, Planetary Systems Composite Parameters (`pscomppars`), snapshot of 2026-11-18. This research has made use of the NASA Exoplanet Archive, operated by Caltech under contract with NASA under the Exoplanet Exploration Program.
 
 ## Cite
-Use `CITATION.cff`. Concept DOI (always resolves to the newest version): [10.5281/zenodo.24358421](https://doi.org/10.5281/zenodo.24358421). For exact reproducibility, cite the version DOI of the release you used: v6.1 is [10.5281/zenodo.24430693](https://doi.org/10.5281/zenodo.24430693); v6.1.1, with identical numerical outputs, is [10.5281/zenodo.24431744](https://doi.org/10.5281/zenodo.24431744).
+Use `CITATION.cff`. Concept DOI (always resolves to the newest version): [10.5281/zenodo.24358421](https://doi.org/10.5281/zenodo.24358421). For exact reproducibility, cite the version DOI of the release you used: v6.1 is [10.5281/zenodo.24430693](https://doi.org/10.5281/zenodo.24430693); v6.1.1 (documentation and top-N, numerically identical) is [10.5281/zenodo.24431744](https://doi.org/10.5281/zenodo.24431744); v6.2, which adds the IJA analyses, is [10.5281/zenodo.24730291](https://doi.org/10.5281/zenodo.24730291).

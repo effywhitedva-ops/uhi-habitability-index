@@ -1,5 +1,5 @@
 {
-  "title": "UHI v6.1.1: facility-specific probabilistic priority lists of temperate exoplanets for JWST and ELT (code, data and Sobol N=512 sensitivity)",
+  "title": "UHI v6.2: facility-specific probabilistic priority lists of temperate exoplanets for JWST and ELT (code, data, Sobol N=512 sensitivity, and pre-registered VoI and PandExo analyses)",
   "upload_type": "software",
   "creators": [
     {
@@ -9,7 +9,8 @@
     }
   ],
   "license": "MIT",
-  "version": "6.1.1",
+  "version": "6.2",
+  "publication_date": "2026-12-01",
   "keywords": [
     "exoplanets",
     "target prioritization",
@@ -18,7 +19,36 @@
     "ELT",
     "Monte Carlo",
     "Sobol sensitivity analysis",
-    "cosmic shoreline"
+    "cosmic shoreline",
+    "value of information",
+    "exposure time calculator",
+    "PandExo"
   ],
-  "description": "<p>Version 6.1.1 of the UHI code and data products: a documentation release of v6.1 (English code comments and docstrings, README corrections, and a new top-N membership analysis). The model code and every numerical output are identical to v6.1 (version DOI 10.5281/zenodo.24430693). It assigns temperate exoplanets from the NASA Exoplanet Archive (pscomppars snapshot of 2026-11-18; 6,112 planets scored) a probabilistic priority for atmospheric follow-up. Ten thousand realizations per planet carry catalogue uncertainties through a smooth tidal-locking climate treatment, atmospheric retention under cumulative stellar XUV (cosmic shoreline), a per-draw rocky / Hycean / gas-rich class, and a detection model for JWST (transiting) or ELT/PCS reflected light (non-transiting). Lists are given per facility and per class.</p><p><strong>Main numbers.</strong> Planets with a non-zero survival probability at 5&sigma; and 3&sigma;: 255 rocky, 71 Hycean, 287 combined.</p><p><strong>Global sensitivity.</strong> Saltelli&ndash;Sobol, N = 512, 32 parameters, 17,408 evaluations per threshold; 95% bootstrap intervals on mean total-order indices. Rocky branch: the closing criterion is met on the half-width reading (all ten leading indices below 0.05 at both thresholds) but not on the full-width reading (9 of 10 at both thresholds). The position and width of the cosmic shoreline dominate (S<sub>T</sub> 0.22 and 0.12 at 5&sigma;; 0.25 and 0.14 at 3&sigma;). <strong>The Hycean branch is INDICATIVE, not converged</strong> (6 of 10 on the half-width reading and 2&ndash;3 of 10 on the full-width reading; 11 of its 17 outputs are degenerate and cannot be recovered by a larger N, while the effect of a larger N on the six retained outputs has not been tested); it is led by the H<sub>2</sub> envelope pressure (S<sub>T</sub> 0.71).</p><p><strong>Example use.</strong> To shortlist JWST transmission targets among likely rocky worlds, filter results/v6.1/uhi_v6_rocky_main_5s.csv to transiting planets and sort by UHI_rank; the Sobol tables then show which inputs would most change that order.</p><p>Contents: Python source with English documentation, tests, the AST check used to confirm that v6.1.1 changes no code, the top-N membership script and tables, the catalogue snapshot and auxiliary tables, per-branch results for 24 variants (12 prior and model variants at two thresholds), prior-robustness and Phase 1 check tables, Sobol outputs sufficient to regenerate the report, figures, run logs and the pinned environment. See README.md and CHANGELOG.md in the archive.</p><p>This version supersedes, but does not replace, the frozen v5.2 package (version DOI 10.5281/zenodo.24358996), which remains citable on its own.</p><p>AI use: two custom LLM-based agents (Shoggothsito, implementation and execution; Aetherios, technical review) assisted under the author's direction; see docs/AI_DISCLOSURE.md for the validation steps.</p><p>License: code MIT; data, results and figures CC BY 4.0. NASA Exoplanet Archive data are public (NASA/IPAC).</p>"
+  "related_identifiers": [
+    {
+      "identifier": "2611.31181",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24431744",
+      "relation": "isNewVersionOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24358421",
+      "relation": "isVersionOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/effywhitedva-ops/uhi-habitability-index",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "description": "<p>Version 6.2 of the UHI code and data products: the published v6.1.1 package (English-documented v6.1 code and lists; version DOI 10.5281/zenodo.24431744) plus a new folder, <code>analyses_ija/</code>, with two analyses pre-registered and then run for the International Journal of Astrobiology manuscript. The model code and every numerical output under <code>results/v6.1/</code> are identical to v6.1.1 and to v6.1 (version DOI 10.5281/zenodo.24430693). The new analyses were not used to rescore those lists.</p>\n<p>The framework assigns temperate exoplanets from the NASA Exoplanet Archive (pscomppars snapshot of 2026-11-18; 6,112 planets scored) a probabilistic priority for atmospheric follow-up. Ten thousand realizations per planet carry catalogue uncertainties through a smooth tidal-locking climate treatment, atmospheric retention under cumulative stellar XUV (cosmic shoreline), a per-draw rocky / Hycean / gas-rich class, and a detection model for JWST (transiting) or ELT/PCS reflected light (non-transiting). Lists are given per facility and per class.</p>\n<p><strong>Main numbers (unchanged from v6.1).</strong> Planets with a non-zero survival probability at 5&sigma; and 3&sigma;: 255 rocky, 71 Hycean, 287 combined. Saltelli&ndash;Sobol, N = 512: the rocky branch meets the half-width closing criterion (10/10) but not the full-width reading (9/10). <strong>The Hycean branch is INDICATIVE, not converged.</strong></p>\n<p><strong>Value of information (new in v6.2; pre-registered).</strong> On the 5&sigma; rocky top tens, a new radius exceeds the decision-relevance threshold for all ten rocky ELT/PCS targets. A 20% mass or a 30% age alone is not decision-relevant for the JWST list. 18 of 31 measurement&ndash;target pairs are relevant, all of them ELT.</p>\n<p><strong>PandExo comparison (new in v6.2; pre-registered).</strong> PandExo 2026.7.2 and Pandeia 2026.7, NIRISS SOSS order 1, versus the JWST observability term. Ranks agree (Spearman &rho; = 0.879 &ge; 0.70), which is the pre-registered criterion. The diagnostic SNR &ge; 5 decision matches in 5 of 10 targets; that count is not the pre-registered rule. UHI orders candidates; exposure calculations belong to a dedicated tool. Official Pandeia reference data (~4 GiB of PSFs) are not shipped; <code>analyses_ija/etc_data/README.md</code> gives the STScI download locations.</p>\n<p>This version supersedes, but does not replace, v6.1.1 and the frozen v5.2 package (version DOI 10.5281/zenodo.24358996), which remain citable on their own. The v6.1 framework preprint is arXiv:2611.31181.</p>\n<p>AI use: two custom LLM-based agents assisted under the author's direction. Shoggothsito (Grok Bot; the specific underlying model version is not exposed to users) implemented and ran the work. Aetherios (Gemini Ne&oacute;n) provided technical review. See docs/AI_DISCLOSURE.md.</p>\n<p>License: code MIT; data, results and figures CC BY 4.0. NASA Exoplanet Archive data are public (NASA/IPAC).</p>"
 }

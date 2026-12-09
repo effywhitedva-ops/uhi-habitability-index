@@ -1,0 +1,8 @@
+{
+  "n_pairs": 31,
+  "n_relevant": 18,
+  "seconds": 494.0,
+  "seed_meas": 43,
+  "N_obs": 200,
+  "rule": "E|dP|>=0.05 or E|dR|>=2"
+}

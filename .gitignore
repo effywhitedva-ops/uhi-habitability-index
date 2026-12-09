@@ -11,3 +11,13 @@ repro/
 # Sobol report regenerated with the README tag (new files beside the shipped v6.1_n512 ones)
 tables/sobol_repro_n512_*
 figures/fig_repro_n512_sobol_ST.png
+
+# Local venv and official Pandeia/Synphot data for the IJA ETC comparison
+# (not shipped; see analyses_ija/etc_data/README.md)
+.venv_pandexo/
+analyses_ija/.venv_pandexo/
+analyses_ija/etc_data/pandeia_data-*/
+analyses_ija/etc_data/pandeia_psfs-*/
+analyses_ija/etc_data/synphot*/
+analyses_ija/etc_data/*.tar.gz
+analyses_ija/etc_data/*.log

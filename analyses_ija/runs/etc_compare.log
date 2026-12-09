@@ -1,0 +1,140 @@
+Pandeia Engine version:  2026.7
+Pandeia RefData version: 2026.7
+Pandeia PSFs version:    2026.7
+Synphot Data:            <ANALYSES_IJA_ROOT>/etc_data/synphot/grp/redcat/trds
+== TRAPPIST-1 e ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=6.258697444028906 err=
+== Kepler-442 b ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=0.1175357482060771 err=
+== TRAPPIST-1 f ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=5.714819130314128 err=
+== TRAPPIST-1 d ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=7.501542927121667 err=
+== TOI-1452 b ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=2.86328212965289 err=
+== Gliese 12 b ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=5.740664094654681 err=
+== Kepler-452 b ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=0.07185466949373756 err=
+== Kepler-1544 b ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=0.17537304151329974 err=
+== Kepler-1649 c ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=0.665602465549018 err=
+== TRAPPIST-1 g ==
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: crs has been replaced by cosmic_rays_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: ffnoise has been replaced by flat_field_noise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: readnoise has been replaced by readnoise_on
+  warn(msg)
+<ANALYSES_IJA_ROOT>/.venv_pandexo/lib/python3.13/site-packages/pandeia/engine/etc3D.py:34: UserWarning: Calculation Configuration API change: saturation has been replaced by saturation_on
+  warn(msg)
+  ok=True SNR_ETC=5.373835610214394 err=
+{
+  "pandeia.engine": "2026.7",
+  "pandexo.engine": "2026.7.2",
+  "pandeia_refdata": "<ANALYSES_IJA_ROOT>/etc_data/pandeia_data-2026.7-jwst",
+  "PSF_DIR": "<ANALYSES_IJA_ROOT>/etc_data/pandeia_psfs-2026.7rc1-jwst",
+  "PYSYN_CDBS": "<ANALYSES_IJA_ROOT>/etc_data/synphot/grp/redcat/trds",
+  "INST": "NIRISS SOSS",
+  "sat_level": 100.0,
+  "sat_unit": "%",
+  "baseline": 1.0,
+  "baseline_unit": "frac",
+  "noise_floor": 0.0,
+  "R": null,
+  "pandeia_version_call": "None",
+  "soss_order1_wmin_um": 0.83,
+  "soss_order1_wmax_um": 2.81,
+  "soss_range_s": 0.089,
+  "runtime_s": 141.146,
+  "spearman_rho": 0.8787878787878788,
+  "all_ten_finite": true,
+  "agreement_label": "acuerdo",
+  "median_ratio_UHI_over_ETC": 0.6411038018195137,
+  "n_snr5_agree": 5
+}
+       planet  ntr  SNR_UHI  SNR_ETC  ratio_UHI_over_ETC
+ TRAPPIST-1 e   10 3.884668 6.258697            0.620683
+ Kepler-442 b    3 0.129028 0.117536            1.097778
+ TRAPPIST-1 f   10 3.321983 5.714819            0.581293
+ TRAPPIST-1 d   10 4.962454 7.501543            0.661524
+   TOI-1452 b   10 0.842321 2.863282            0.294180
+  Gliese 12 b   10 0.773946 5.740664            0.134818
+ Kepler-452 b    1 0.054214 0.071855            0.754489
+Kepler-1544 b    2 0.136669 0.175373            0.779305
+Kepler-1649 c   10 0.809320 0.665602            1.215921
+ TRAPPIST-1 g   10 2.995612 5.373836            0.557444
+label: acuerdo rho: 0.8787878787878788

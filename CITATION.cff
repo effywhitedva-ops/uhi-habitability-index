@@ -1,25 +1,31 @@
 cff-version: 1.2.0
 message: "If you use this software or its priority lists, please cite it using the metadata below. Cite the version DOI shown on Zenodo for the release you used."
-title: "UHI v6.1.1: facility-specific probabilistic priority lists of temperate exoplanets"
-version: "6.1.1"
-date-released: 2026-11-21
+title: "UHI v6.2: facility-specific probabilistic priority lists of temperate exoplanets"
+version: "6.2"
+date-released: 2026-12-01
 authors:
   - family-names: Viridis
     given-names: Effy
     orcid: "https://orcid.org/0009-0004-5620-5352"
     affiliation: "Independent Researcher, El Salvador"
 license: MIT
-doi: "10.5281/zenodo.24431744"
+doi: "10.5281/zenodo.24730291"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.24730291"
+    description: "Version DOI of v6.2"
+  - type: doi
     value: "10.5281/zenodo.24431744"
-    description: "Version DOI of v6.1.1"
+    description: "Version DOI of v6.1.1 (lists numerically identical to v6.2)"
   - type: doi
     value: "10.5281/zenodo.24430693"
-    description: "Version DOI of v6.1 (numerically identical to v6.1.1)"
+    description: "Version DOI of v6.1 (numerically identical lists)"
   - type: doi
     value: "10.5281/zenodo.24358421"
     description: "Concept DOI (all versions)"
+  - type: arxiv
+    value: "2611.31181"
+    description: "Preprint of the UHI v6.1 framework"
 repository-code: "https://github.com/effywhitedva-ops/uhi-habitability-index"
 keywords:
   - exoplanets
@@ -29,6 +35,9 @@ keywords:
   - ELT
   - Monte Carlo
   - Sobol sensitivity analysis
+  - value of information
+  - exposure time calculator
+  - PandExo
 abstract: >
   Monte Carlo framework that turns NASA Exoplanet Archive uncertainties
   into per-facility (JWST transiting, ELT/PCS reflected light) and
@@ -40,3 +49,6 @@ abstract: >
   full-width reading (9/10), and the Hycean branch is released as
   indicative. Version 6.1.1 adds English code documentation, README
   corrections and a top-N membership analysis, with no numerical change.
+  Version 6.2 adds a pre-registered per-target value-of-information
+  analysis and a pre-registered PandExo 2026.7.2 comparison, with no
+  change to the v6.1 lists.

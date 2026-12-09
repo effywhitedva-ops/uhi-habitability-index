@@ -1,0 +1,1 @@
+RNG restore: max abs score difference 0.0 on all 20 targets (unchanged row, restored official generator state).
